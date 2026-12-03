@@ -64,6 +64,7 @@ Dive deep into your link profile to uncover growth opportunities and mitigate ri
 *   [Monitor Backlinks](https://monitorbacklinks.com/) - Identify good and bad backlinks for you and your competition.
 *   [Respona](https://respona.com/) - Streamline your link building efforts with this all-in-one tool.
 *   [BacklinkGPT](https://www.backlinkgpt.com/) - Harness AI power for faster link building with personalized outreach messages.
+*   [GEOboom](https://www.geoboom.io/) - Link building and mention outreach to the pages that AI answers and Google already cite in your niche.
 *   Other "All-in-One SEO tools" offer this feature as well.
 
 ### Content Optimization
