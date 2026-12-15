@@ -42,6 +42,7 @@ Covering everything from keyword research to link analysis, these tools serve as
 *   [Keyword Insights](https://www.keywordinsights.ai/) - Supercharge your content strategy with AI-driven insights.
 *   [Clicks.so](https://www.clicks.so/) - The beginner-friendly, affordable SEO solution.
 *   [SEO Utils](https://seoutils.app/) - Elevate your SEO game with this desktop application compatible across macOS, Windows, and Linux.
+*   [SeoByAgents](https://seobyagents.com/docs) - Hosted keyword, SERP, backlink and AI-visibility research for agents through MCP, CLI and API; account activation and paid research credits required.
 
 ### Keyword Research
 
