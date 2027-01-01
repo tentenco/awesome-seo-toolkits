@@ -149,6 +149,7 @@ Ensure your website meets essential standards and specifications.
 *   [Robots.txt Checker](https://support.google.com/webmasters/answer/6062598?hl=en) - Verify robots.txt files for errors.
 *   [Lighthouse Rich Result Checker](https://search.google.com/test/rich-results) - Test if your website is eligible for rich results in Google Search.
 *   [XML Sitemap Checker](https://www.xml-sitemaps.com/validate-xml-sitemap.html) - Validate XML sitemaps for errors.
+*   [Free Sitemap Checker](https://sitemap.stunlist.com/?ref=tentenco-awesome) - Finds a site's XML sitemap and checks sitemap URLs for 404 errors, redirects, noindex tags and robots.txt blocks.
 
 ### Miscellaneous Tools
 
